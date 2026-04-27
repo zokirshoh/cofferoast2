@@ -1,0 +1,92 @@
+.contact {
+  display: flex;
+  .baner {
+    .ban {
+      margin-left: 165px;
+    }
+  }
+  .container2 {
+    margin-left: 125px;
+    .top {
+      margin-top: 88px;
+      h3 {
+        @include font(900, 40px, 0%, #83888f);
+      }
+      @include flex(center, space-between, 79.59px);
+    }
+    .colors {
+      margin-top: 56px;
+      @include flex(center, start, 23px);
+      .bans {
+        padding: 32px 28px;
+        background-color: #f4f1eb;
+        width: 228px;
+        height: 250px;
+        border-radius: 8px;
+        h5 {
+          @include font(900, 24px, 0%, #333d4b);
+        }
+        p {
+          @include font(400, 16px, 0%, #333d4b);
+          margin-top: 24px;
+        }
+      }
+      .banss {
+        padding: 32px 28px;
+        background-color: #0e8784;
+        width: 228px;
+        height: 250px;
+        border-radius: 8px;
+        h5 {
+          @include font(900, 24px, 0%, #ffffff);
+        }
+        p {
+          @include font(400, 16px, 0%, #fefcf7);
+          margin-top: 24px;
+        }
+      }
+      .bansss {
+        padding: 32px 28px;
+        background-color: #fdd6ba;
+        width: 228px;
+        height: 250px;
+        border-radius: 8px;
+        h5 {
+          @include font(900, 24px, 0%, #333d4b);
+        }
+        p {
+          @include font(400, 16px, 0%, #333d4b);
+          margin-top: 24px;
+        }
+      }
+    }
+    .tips {
+      width: 730px;
+      height: 208px;
+      background-color: #2C343E;
+      margin-top: 88px;
+      border-radius: 10px;
+      padding: 27px 64px;
+      span{
+        @include font(400, 16px, 0%, #FFFFFF);
+        font-family: "Barlow";
+      }
+      p{
+        @include font(900, 22px, 0%, #FFFFFF);
+        margin-top: 16px;
+        span{
+          @include font(900, 24px, 0%, #0e8784);
+        }
+      }
+    }
+    button{
+      margin-top: 40px;
+      padding: 15px 35.5px;
+      @include font(900, 18px, 0%, #FEFCF7);
+      border: none;
+      background-color: #66D2CF;
+      border-radius: 6px;
+      margin-left: 505px;
+    }
+  }
+}
